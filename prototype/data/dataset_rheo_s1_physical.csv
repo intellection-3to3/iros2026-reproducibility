@@ -1,0 +1,9 @@
+# Physical rheology proxy dataset from 2026-06-02 S1 experiment (pastry bag extrusion proxy test)
+# Generated from vision pipeline on real mortar photos/videos (Photos/ + _audit frames)
+# Maps to ProxyId in umst-core sensing/proxies.rs + used for epistemic selection validation
+# vs synthetic UCI concrete datasets in the reproducibility package.
+#
+# Columns: mix_id, rep, w_c, sf_pct, sp_pct_bwoc, pumpability_proxy (from bead extrudability 0-1), air_content_visual (inferred %), structuration_rate (1/s or normalized), buildability_layers, slug_mean_mass_g (direct τ0 proxy), effort_proxy (1=cheap video, 5=destructive)
+# "ground_truth" here is a placeholder (no 28d strength; this is fresh-state focus). For full, would add later hardened tests.
+mix_id,rep,w_c,sf_pct,sp_pct_bwoc,pumpability_proxy,air_content_visual,structuration_rate,buildability_layers,slug_mean_mass_g,effort_proxy,notes
+S1,1,0.45,10,1.0,0.55,8.5,0.45,3.5,0.52,2,"real physical: bead rough/pinholes (high air from 1% SP), slugs 0.44g t0->0.60g aged (+36%), 3-4 layers t0. Cheap hand proxy after rigid pump failed. See tensor_fill.json and DETAILED_ANALYSIS for full ranges + clips."
